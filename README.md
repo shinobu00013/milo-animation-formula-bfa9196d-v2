@@ -12,4 +12,4 @@ Entrants write the formula that makes AI animation video of Milo the Orange Cat 
 python3 main.py
 ```
 
-Writes the 895-character production formula to `/output/entry.txt` (UTF-8, 1-1000 char gate).
+Writes the 992-character production formula to `/output/entry.txt` (UTF-8, 1-1000 char gate).
